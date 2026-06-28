@@ -2,7 +2,7 @@ import { Link, NavLink } from "react-router-dom";
 import { useAppContext } from "../context/AppContext";
 
 function Navbar() {
-    const { theme, toggleTheme, userName } = useAppContext();
+    const { theme, toggleTheme } = useAppContext();
 
     return (
         <nav className="navbar">
@@ -18,7 +18,6 @@ function Navbar() {
             </div>
 
             <div className="nav-right">
-                <span>{userName}</span>
                 <button onClick={toggleTheme}>
                     {theme === "light" ? "Dark" : "Light"}
                 </button>

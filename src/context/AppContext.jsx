@@ -4,7 +4,7 @@ const AppContext = createContext();
 
 export function AppProvider({ children }) {
     const [theme, setTheme] = useState("light");
-    const [userName] = useState("Bandi");
+    const [userName] = useState("");
 
     function toggleTheme() {
         setTheme(theme === "light" ? "dark" : "light");
