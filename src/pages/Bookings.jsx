@@ -4,7 +4,7 @@ const initialBookings = [
     {
         id: 1,
         name: "Vindhya",
-        desttination: "Meghalaya",
+        destination: "Meghalaya",
         date: "2026-08-16",
         status: "Pending",
     },
